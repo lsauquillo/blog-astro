@@ -1,0 +1,111 @@
+---
+// src/components/Navigation.astro
+---
+
+<nav class="bg-gray-600 text-white px-6 py-4 shadow-lg">
+  <ul class="flex justify-end items-center gap-4">
+
+    <!-- Inicio -->
+    <li>
+      <a
+        href="/"
+        class="px-3 py-2 rounded-md transition-colors hover:bg-gray-200 hover:text-black"
+      >
+        Inicio
+      </a>
+    </li>
+
+    <!-- Nosotros -->
+    <li>
+      <a
+        href="/nosotros"
+        class="px-3 py-2 rounded-md transition-colors hover:bg-gray-200 hover:text-black"
+      >
+        Nosotros
+      </a>
+    </li>
+
+    <!-- Dropdown Posts -->
+    <li class="relative group">
+
+      <button
+        class="px-3 py-2 rounded-md transition-colors hover:bg-gray-200 hover:text-black flex items-center gap-2"
+      >
+        Posts
+        <span>▼</span>
+      </button>
+
+      <!-- Menu -->
+      <ul
+        class="absolute right-0 mt-2 w-64 bg-white text-black rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 overflow-hidden"
+      >
+
+        <li>
+          <a
+            href="/posts/post-1"
+            class="block px-4 py-3 hover:bg-gray-100"
+          >
+            HTML Semántico
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="/posts/post-2"
+            class="block px-4 py-3 hover:bg-gray-100"
+          >
+            CSS Flexbox y Grid
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="/posts/post-3"
+            class="block px-4 py-3 hover:bg-gray-100"
+          >
+            JavaScript Moderno
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="/posts/post-4"
+            class="block px-4 py-3 hover:bg-gray-100"
+          >
+            Astro Framework
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="/posts/post-5"
+            class="block px-4 py-3 hover:bg-gray-100"
+          >
+            Vue 3
+          </a>
+        </li>
+
+        <li>
+          <a
+            href="/posts/post-6"
+            class="block px-4 py-3 hover:bg-gray-100"
+          >
+            Inteligencia Artificial
+          </a>
+        </li>
+
+      </ul>
+    </li>
+
+    <!-- Tags -->
+    <li>
+      <a
+        href="/tags"
+        class="px-3 py-2 rounded-md transition-colors hover:bg-gray-200 hover:text-black"
+      >
+        Tags
+      </a>
+    </li>
+
+  </ul>
+</nav>
