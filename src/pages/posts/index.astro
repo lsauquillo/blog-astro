@@ -1,0 +1,110 @@
+---
+// src/pages/posts/index.astro
+
+import '../../styles/global.css';
+import Layout from '../../layouts/Layout.astro';
+import Navigation from '../../components/Navigation.astro';
+import CardPost from "../../components/CardPost.astro";
+---
+
+<Layout>
+  <Navigation/>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <title>Posts</title>
+  </head>
+
+  <body class="bg-base-200 min-h-screen">   
+
+    <!-- Hero -->
+    <section class="hero py-20">
+      <div class="hero-content text-center">
+
+        <div class="max-w-2xl">
+
+          <div class="badge badge-primary badge-outline mb-4">
+            Blog
+          </div>
+
+          <h1 class="text-5xl font-bold mb-6">
+            Últimos Posts
+          </h1>
+
+          <p class="text-lg text-base-content/70 leading-8">
+            Explora artículos sobre HTML, CSS, JavaScript,
+            Astro, Vue e Inteligencia Artificial.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Grid Posts -->
+    <main class="container mx-auto px-6 pb-20">
+
+      <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+
+        <CardPost
+          title="Introducción a HTML Semántico"
+          author="Luis Garcia"
+          pubDate="2026-05-13"
+          description="Aprende cómo utilizar etiquetas semánticas en HTML moderno."
+          href="/posts/post-1"
+          tag="HTML"
+        />
+
+        <CardPost
+          title="Flexbox y Grid en CSS Moderno"
+          author="Luis Garcia"
+          pubDate="2026-05-13"
+          description="Descubre las diferencias entre Flexbox y CSS Grid."
+          href="/posts/post-2"
+          tag="CSS"
+        />
+
+        <CardPost
+          title="JavaScript ES2026 para Principiantes"
+          author="Luis Garcia"
+          pubDate="2026-05-13"
+          description="Conoce las características modernas de JavaScript."
+          href="/posts/post-3"
+          tag="JavaScript"
+        />
+
+        <CardPost
+          title="Creando Sitios Ultra Rápidos con Astro"
+          author="Luis Garcia"
+          pubDate="2026-05-13"
+          description="Astro permite construir sitios rápidos y optimizados."
+          href="/posts/post-4"
+          tag="Astro"
+        />
+
+        <CardPost
+          title="Introducción a Vue 3"
+          author="Luis Garcia"
+          pubDate="2026-05-13"
+          description="Vue 3 facilita el desarrollo de interfaces reactivas."
+          href="/posts/post-5"
+          tag="Vue"
+        />
+
+        <CardPost
+          title="Cómo la IA Está Transformando el Desarrollo Web"
+          author="Luis Garcia"
+          pubDate="2026-05-13"
+          description="La inteligencia artificial cambia la forma de programar."
+          href="/posts/post-6"
+          tag="AI"
+        />
+
+      </section>
+
+    </main>
+
+  </body>
+</html>

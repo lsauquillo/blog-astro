@@ -10,21 +10,29 @@ image:
 tag: "AI"
 ---
 
-# Cómo la IA Está Transformando el Desarrollo Web
+
 
 La inteligencia artificial está revolucionando el desarrollo de software.
 
 Hoy en día existen herramientas capaces de:
+<div style="padding: 20px; margin: 30px; background: #ffffff;">
+<ul style="padding-left: 200px; margin: 0; text-align: left;">
+  <li>Generar código</li>
+  <li>Detectar errores</li>
+  <li>Optimizar rendimiento</li>
+  <li>Crear interfaces automáticamente</li>
+</ul>
+</div>
 
-- Generar código
-- Detectar errores
-- Optimizar rendimiento
-- Crear interfaces automáticamente
 
 ## Beneficios
+<div style="padding: 20px; margin: 30px; background: #c3c3c3;">
+<ul style="padding-left: 200px; margin: 0; text-align: left;">
+  <li>Mayor productividad</li>
+  <li>Automatización</li>
+  <li>Mejor experiencia de usuario</li> 
+</ul>
+</div>
 
-- Mayor productividad
-- Automatización
-- Mejor experiencia de usuario
 
 La IA se está convirtiendo en una herramienta imprescindible para desarrolladores modernos.

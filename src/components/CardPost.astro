@@ -1,0 +1,56 @@
+---
+// src/components/CardPost.astro
+
+interface Props {
+  title: string;
+  author: string;
+  pubDate: string;
+  description: string;
+  href: string;
+  tag?: string;
+}
+
+const {
+  title,
+  author,
+  pubDate,
+  description,
+  href,
+  tag = "Post"
+} = Astro.props;
+---
+
+<a
+  href={href}
+  class="block bg-base-100 rounded-3xl shadow-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+>
+  
+  <div class="p-6 flex flex-col gap-4 h-full">
+
+   
+    <!-- Title -->
+    <h2 class="text-md font-bold leading-tight">
+      {title}
+    </h2>
+
+    <!-- Description -->
+    <p class="text-sm flex-1">
+      {description}
+    </p>
+
+    <!-- Footer -->
+    <div class="flex items-center justify-between pt-4 border-t border-base-300 text-sm text-base-content/60">
+
+      <span>
+        👤 {author}
+      </span>
+
+      <span>
+        📅 {pubDate}
+      </span>
+
+    </div>
+
+  </div>
+
+</a>

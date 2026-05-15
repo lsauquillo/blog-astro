@@ -1,13 +1,8 @@
 
 ---
-
-## `src/pages/posts/post-4.md`
-
-```md
----
 layout: ../../layouts/PostLayout.astro
 title: "Creando Sitios Ultra Rápidos con Astro"
-pubDate: 2026-05-13
+pubDate: 2026-01-20
 description: "Astro permite construir sitios rápidos y optimizados."
 author: "Luis Garcia"
 image:
@@ -16,17 +11,22 @@ image:
 tag: "Astro"
 ---
 
-# Creando Sitios Ultra Rápidos con Astro
+
 
 Astro es un framework moderno orientado al rendimiento y contenido.
 
 Su principal ventaja es enviar menos JavaScript al navegador.
 
 ## Ventajas de Astro
+<div style="padding: 20px; margin: 30px; background: #c2c2c2;">
+<ul style="padding-left: 200px; margin: 0; text-align: left;">
+  <li>Excelente rendimiento</li>
+  <li>SEO optimizado</li>
+  <li>Integración con frameworks</li>
+  <li>Componentes.astro</li>
+</ul>
+</div>
 
-- Excelente rendimiento
-- SEO optimizado
-- Integración con frameworks
-- Componentes `.astro`
+
 
 Astro se ha convertido en una gran alternativa para blogs, landing pages y sitios corporativos.

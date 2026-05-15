@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/PostLayout.astro
 title: "JavaScript ES2026 para Principiantes"
-pubDate: 2026-05-13
+pubDate: 2025-10-05
 description: "Conoce las características modernas de JavaScript."
 author: "Luis Garcia"
 image:
@@ -10,17 +10,22 @@ image:
 tag: "JavaScript"
 ---
 
-# JavaScript ES2026 para Principiantes
+
 
 JavaScript continúa evolucionando con nuevas funcionalidades que facilitan el desarrollo moderno.
 
 ## Características importantes
 
-- Arrow Functions
-- Async/Await
-- Modules
-- Optional Chaining
-- Destructuring
+<div style="padding: 20px; margin: 30px; background: #c2c2c2;">
+<ul style="padding-left: 200px; margin: 0; text-align: left;">
+  <li>Async/Await</li>
+  <li>Arrow Functions</li>
+  <li> Modules</li>
+  <li>Optional Chaining</li>
+  <li>Destructuring</li>
+</ul>
+</div>
+ 
 
 Estas herramientas permiten escribir código más limpio y mantenible.
 
