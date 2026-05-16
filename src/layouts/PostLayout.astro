@@ -1,4 +1,5 @@
 ---
+import "../styles/global.css";
 const { frontmatter } = Astro.props;
 
 const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString(
@@ -6,8 +7,8 @@ const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString(
   {
     day: "2-digit",
     month: "2-digit",
-    year: "numeric"
-  }
+    year: "numeric",
+  },
 );
 ---
 
@@ -16,12 +17,9 @@ const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString(
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <title>{frontmatter.title}</title>
-    
   </head>
-  
 
   <body class="bg-base-200 text-base-content">
-    
     <main class="flex container mx-auto px-6 py-12">
       <article
         style="display: flex; flex-direction: column; align-items: center; text-align: center;"
@@ -55,9 +53,12 @@ const formattedDate = new Date(frontmatter.pubDate).toLocaleDateString(
         <div style="max-width: 650px; text-align: center;">
           <slot />
         </div>
+
+        <div class="mt-6">
+          <a href="/" class="btn btn-primary"> Volver a Inicio </a>
+        </div>
+
       </article>
     </main>
-    
   </body>
-  
 </html>

@@ -1,0 +1,39 @@
+---
+import "../../styles/global.css";
+import Navigation from "../../components/Navigation.astro";
+
+const posts = await Astro.glob("../posts/*.md");
+
+const tags = [
+  ...new Set(posts.map((post) => post.frontmatter.tag))
+];
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Tags</title>
+  </head>
+
+  <body class="bg-base-200 min-h-screen">
+    <Navigation />
+
+    <main class="container mx-auto px-6 py-12">
+      <h1 class="text-4xl font-bold text-center mb-10">
+        Tags
+      </h1>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        {tags.map((tag) => (
+          <a
+            href={`/tags/${tag.toLowerCase()}`}
+            class="btn btn-primary"
+          >
+            {tag}
+          </a>
+        ))}
+      </div>
+    </main>
+  </body>
+</html>
